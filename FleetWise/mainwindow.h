@@ -17,6 +17,9 @@ public:
     explicit MainWindow(QWidget *parent = nullptr);
     ~MainWindow() override;
 
+private slots:
+    void showVehiclesPage();
+
 private:
     Ui::MainWindow *ui;
 };
