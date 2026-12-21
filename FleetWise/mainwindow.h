@@ -3,6 +3,8 @@
 
 #include <QMainWindow>
 
+class QStackedWidget;
+
 QT_BEGIN_NAMESPACE
 namespace Ui {
 class MainWindow;
@@ -19,8 +21,11 @@ public:
 
 private slots:
     void showVehiclesPage();
+    void showDashboardPage();
+
 
 private:
     Ui::MainWindow *ui;
+    QStackedWidget *pageStack;
 };
 #endif // MAINWINDOW_H
